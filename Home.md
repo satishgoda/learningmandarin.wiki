@@ -7,3 +7,7 @@ Welcome to the learningmandarin wiki!
 * http://www.perapera.org/category/language-hacks
 * https://resources.allsetlearning.com/chinese/grammar/Main_Page
 * https://resources.allsetlearning.com/chinese/grammar/A1_grammar_points
+
+* http://www.chineselanguageguide.com/grammar/adjective.asp
+* https://resources.allsetlearning.com/chinese/grammar/ASGG25MD
+* https://resources.allsetlearning.com/chinese/grammar/Offering_choices_with_%22haishi%22
